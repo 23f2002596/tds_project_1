@@ -1,0 +1,7 @@
+{
+  "prompt": "A wide cinematic graveyard with a clear left-to-right progression, very few scattered graves on the far left gradually increasing in number and density toward the right until it becomes an overwhelming sea of tightly packed graves, smooth continuous transition with no gaps, left side brighter and clearer sky, right side darker with polluted smog-filled atmosphere, ground becoming more barren toward the right, subtle human silhouettes on the left fading into graves on the right, symbolizing increasing deaths over time, emotional, haunting, minimalistic, no text, no labels, no charts, high resolution",
+  "model": "DALL·E (via ChatGPT)",
+  "dataset_name": "Global Burden of Disease (GBD) – Air Pollution Deaths",
+  "dataset_url": "https://ourworldindata.org/air-pollution",
+  "insight": "Air pollution deaths have risen sharply over time"
+}
